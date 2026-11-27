@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Título e descrição (o que aparece no Google) -->
+  <title>Sawaru | Massoterapia & Acupuntura em Asa Norte, Brasília</title>
+  <meta name="description" content="Sawaru: massoterapia e acupuntura na Asa Norte, Brasília. Massagem terapêutica, relaxante, pedras quentes, reflexologia podal, shiatsu e acupuntura. Aberto todos os dias das 9h às 21h. Agende pelo WhatsApp (61) 99155-0963.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#1c3c04">
+  <link rel="canonical" href="https://www.sawaru.com.br/">
+
+  <!-- Redes sociais -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Sawaru">
+  <meta property="og:title" content="Sawaru | Massoterapia & Acupuntura em Brasília">
+  <meta property="og:description" content="Massagem terapêutica, relaxante, pedras quentes, reflexologia e acupuntura na Asa Norte, Brasília. Aberto todos os dias das 9h às 21h.">
+  <meta property="og:url" content="https://www.sawaru.com.br/">
+  <meta property="og:image" content="https://www.sawaru.com.br/assets/images/hero-sawaru.jpg">
+  <meta property="og:image:alt" content="Sala de atendimento da Sawaru, em Brasília">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sawaru | Massoterapia & Acupuntura em Brasília">
+  <meta name="twitter:description" content="Um oásis de bem-estar na Asa Norte: massoterapia, acupuntura e terapias integrativas. Agende pelo WhatsApp.">
+  <meta name="twitter:image" content="https://www.sawaru.com.br/assets/images/hero-sawaru.jpg">
+  <meta name="twitter:image:alt" content="Sala de atendimento da Sawaru, em Brasília">
+
+  <!-- Favicon: logo original da Sawaru (site antigo), embutido para evitar cache do "S" -->
+  <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAAHB0lEQVR42pVWa2wU1xX+zr0zszv73jVrY4zBvI3BUAgOhYJwmqAGmlCRiCaVUlWEqlFBpVKkVulLbVWqqmpS9UcqJU3VuhWK2tKooLSO8lCiQCnEISXlZQrBGGPMLvixXu975t7TH8sa74YAvRrN7ty5OufOPd/3nY8iuzcBxGAABDBujKn/ARDI1Spk+57btvNP77/dfeJo0OtTrHGnIRgAGFT7gqsfieBoN+YPPt7xwLKZ8xzlEBHuYhjlVcR3WKeZbdNzNjGw//i73SePWJZ1N9sHIGqeqXL/+PbKM5lCnhmEu9r+LRJMnv7NYhBJIUAASJDIOAWXFRFAEESCBP+/Caq+gOAoN5WfKJehVCoUSgVHKwCSRMEtpQs5otsd8C0ScOWSQmRz2YfbP73nC18dz03knOJnF98DwBQkSIxkUvPrmx5b1Vl0iuKTCy69qxd8HDxSCCmEIJEpZj+/fO2Pt+xoDMWOD/z3F9t2Hh8831LXIIniwfDr3/zl3PiMl/75qs+yBQki0lrXoMuoiU4gV7sThazWKuwPCtD0UExpfV/ryo+uD8yrn5k4+tqihpbtazcHvf54MJpIj4bsQEk5mWJOQER8Ac3MzLc+IkliopDZsW7z376+5+mNj4W9Ps16RfMCKcQrH7y9umVJ2BtwS47jOpuWrvn3pV4A8+MzmyIxsNqxdvOBXT994Ymni24VRUQNmxTzeD675VPrn/viNw596/mNSzuWNM0FcHF4aEPrSqVV/1hyJJOKB6MArk+M2ZanY/aivTt+8NuvPPPQss+MZTP5Yl4KUZVg8nuYYQrjo2uDSitXqbpAZP289rpAODE+YgkjHoga0uhNXF7QMIuBhfFZp65cALBu/jKttdJaaX15NFkjAwLVnCJBJdchwJCy92p/3B8m0PnkwOxpjQAidmBL+5rN7WsIaGua03f9CoB7W9re6ztdxgWRuB1MGUxEBdcpaRfA0GiydcYcAMn0aHO0vky6ukCoDPuZ0fqxbBrA4hlzSqo0np+oJf3UBJPUFaCS67hKAbiaHm6OTQeQLeYjvmB5ZcDymYYBIOj1l4/FlMa0QLR/OAEgW8qDqoSmugaAEJRzikXXATCey0b9QQCu0lLI8pqI7TelAUAIcpSjWQGIhyJjuTQDyfQYiBiMCpCqlITBUsh0PjuSHQfguE45rmUYBbdYXhOyA+UEeaeYc0qGMBhghiElAeeSly3DZGZUqCBqVMIQYjyXOTXYp1krIFPIMTgWCCVSo2X6xGy/ISSARGqEGEREQCI90lLXODCaPJsYsE0PM9MnaxEJEl1HXhMkZsUaPhw4R6D58eaziX4iUlqHA0EGa9bHLvVOj05TWg9nUsn0yMxowwsH908UcoYQjKlMrtZ+V6uQL/DGmZ7fHDqw9Z7O188cLbrOosbZjlZnE/1SiPsWdcT8YUHiSN/JrSs2SCFeOnRgzdz2N3p7fvXWvqDtV6ynRqTw7k2T/ZcBIcDM47kJQHcuXDGYutYYrW8O1/UND7larZ27NB6MBjx2uph78/R7j6zsPJccfOXDg9PDsf7hpEUSJFxV0TtmvpGgAiFDirxTJPCuzq2Pruz0Gh6fx+O4rqtdj2ERUb5UVKwIsAwrbPuJxK6Xn123cPmDbWsIiNiBPd1/ePHgqzF/SCl1I+ZkfU0p04XsNH/oj09+/4HFHXfshVdS19/vO11wS19atbEpEi9Pnrl6yTSMMhx4qlyb0hjJjrc1zvrrU3taG1tKriNIaLAAyogjBglRcp1/nDh8uO/E0Oh1j2W11s96+ckfxQLhVG7i8IWTvzvcfbTvTMBja75pggwAppTDmbH1C5bve+onDaGYo1xTGprZqpBrcmRULpkZ+1zb6nXzlgdtP4Ce/jN7//77N3uPnb82CFDI69MVBpR/KLT7wXR2fFvH/V3bv+ezvK5SUghXK1MaXUe6/9zzVnPd9LbGllWzW5c2zYnYNwTj4vDQXz54Z9+xd04O9ZUc17a8tmURQ2ld08EMgL+96YmfP7oTgCpHV8o0jK5/dW/v+pkQUrMGs8e0miLTljbNaQhEB1LXei6eHcukLcvyW3bQIzRrPRmaq3Bv1PmC3938ZQCucg0pHaVMw9j/n4Nf2/tsxBeSUjCDAM06kU71jxzVrKWQfstbF4qwZs1ccWCEikmcKj8ysyR++MLJxzvuN6TpKNcyzHfPHd/24g9NaUpBSmtm1swMGFLalsdneb2mRQStudatVCamNhgZXd/ee/VS3/CVR1ZuMKRx/PK5h3/9HUcpSxpa3/SsVDaYDK7u6VOCM+EWHUFa984Len09F07lnEJzrP6h558ZzU7YlkexrrGHt7GLDNy0X9XaM8lkcrUb8QdGMmmf5akBwxRTcAsHftPoc6UNlOvGAPA/zUJQDr5/VcgAAAAASUVORK5CYII=">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/images/favicon-64.png?v=2">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png?v=2">
+
+  <!-- Pré-carrega a imagem do topo -->
+  <link rel="preload" as="image" href="assets/images/hero-sawaru.webp" type="image/webp" fetchpriority="high">
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- Dados estruturados para o Google (Schema.org) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "HealthAndBeautyBusiness",
+        "@id": "https://www.sawaru.com.br/#establishment",
+        "name": "Sawaru",
+        "description": "Espaço de massoterapia e acupuntura na Asa Norte, Brasília, com terapias corporais e energéticas em um ambiente acolhedor.",
+        "url": "https://www.sawaru.com.br/",
+        "telephone": "+556191550963",
+        "email": "sawaruspa@gmail.com",
+        "priceRange": "$$",
+        "image": "https://www.sawaru.com.br/assets/images/hero-sawaru.jpg",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "SRTV/Norte QD.702 - Conj. P, Sala 1041",
+          "addressLocality": "Asa Norte, Brasília",
+          "addressRegion": "DF",
+          "postalCode": "70719-900",
+          "addressCountry": "BR"
+        },
+        "areaServed": ["Asa Norte", "Asa Sul", "Brasília", "Distrito Federal"],
+        "sameAs": ["https://www.instagram.com/sawaruspa/"],
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -15.7843453,
+          "longitude": -47.887916
+        },
+        "hasMap": "https://maps.app.goo.gl/xp1EEy9Cqzrv6cQL9",
+        "employee": {
+          "@type": "Person",
+          "@id": "https://www.sawaru.com.br/#rayane",
+          "name": "Rayane França",
+          "jobTitle": "Massoterapeuta e acupunturista",
+          "hasCredential": [
+            {
+              "@type": "EducationalOccupationalCredential",
+              "credentialCategory": "Formação técnica",
+              "name": "Massoterapia — SENAC-DF"
+            },
+            {
+              "@type": "EducationalOccupationalCredential",
+              "credentialCategory": "Formação",
+              "name": "Medicina Chinesa — ENAC"
+            }
+          ]
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+            "opens": "09:00",
+            "closes": "21:00"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Terapias da Sawaru",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Massagem terapêutica",
+                "description": "Manipulação manual de tecidos moles, membros e articulações para relaxamento, circulação e bem-estar."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Acupuntura clássica",
+                "description": "Terapia milenar chinesa com agulhas finas em pontos específicos para restabelecer o equilíbrio do corpo."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Massagem relaxante",
+                "description": "Massagem suave para acalmar a mente e aliviar a tensão do dia a dia."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Pedras quentes",
+                "description": "Terapia com pedras aquecidas aplicadas ao corpo para relaxamento profundo."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Reflexologia podal",
+                "description": "Estimulação de pontos reflexos dos pés com técnicas manuais."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Shiatsu",
+                "description": "Técnica japonesa de pressão em pontos do corpo para equilibrar energia e relaxar."
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.sawaru.com.br/#website",
+        "url": "https://www.sawaru.com.br/",
+        "name": "Sawaru — Massoterapia & Acupuntura",
+        "inLanguage": "pt-BR",
+        "publisher": { "@id": "https://www.sawaru.com.br/#establishment" }
+      },
+      {
+        "@type": "ItemList",
+        "name": "Terapias da Sawaru em Brasília",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "item": { "@type": "Service", "name": "Massagem terapêutica", "url": "https://www.sawaru.com.br/#massagem-terapeutica" } },
+          { "@type": "ListItem", "position": 2, "item": { "@type": "Service", "name": "Acupuntura clássica", "url": "https://www.sawaru.com.br/#acupuntura" } },
+          { "@type": "ListItem", "position": 3, "item": { "@type": "Service", "name": "Terapias corporais", "url": "https://www.sawaru.com.br/#terapias" } },
+          { "@type": "ListItem", "position": 4, "item": { "@type": "Service", "name": "Equipe", "url": "https://www.sawaru.com.br/#equipe" } },
+          { "@type": "ListItem", "position": 5, "item": { "@type": "Service", "name": "Investimento", "url": "https://www.sawaru.com.br/#investimento" } }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.sawaru.com.br/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "O que significa Sawaru?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Do japonês, Sawaru quer dizer tocar com as mãos e sentir. É isso que guia a equipe: presença, escuta e toque consciente em cada atendimento."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quais terapias são oferecidas na Sawaru?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Para o corpo: massagem terapêutica, relaxante, pedras quentes, reflexologia podal, massagem ayurvédica, shiatsu, drenagem linfática e bambuterapia. Para o equilíbrio: acupuntura clássica, eletroacupuntura, acupressão, moxaterapia, ventosaterapia e acupuntura auricular."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Preciso escolher a terapia antes de agendar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não precisa decidir antes. Conte pelo WhatsApp o que você procura e a escolha é feita junto, com calma."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Qual é o horário de funcionamento?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A Sawaru atende todos os dias, das 9h às 21h."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Onde fica a Sawaru?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Na Asa Norte, Brasília/DF: SRTV/Norte QD.702, Conjunto P, Sala 1041, CEP 70719-900."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como faço para agendar uma sessão?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use um dos botões de WhatsApp ou preencha o formulário. O dia e o horário são confirmados pelo WhatsApp."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="sr-only" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ==================== CABEÇALHO ==================== -->
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a class="logo" href="#topo" aria-label="Sawaru — Massoterapia & Acupuntura, voltar ao início">
+        <span class="logo-marca" aria-hidden="true"><picture><source srcset="assets/images/logo-sawaru.webp" type="image/webp"><img src="assets/images/logo-sawaru.jpg" alt="" width="44" height="44"></picture></span>
+        <span class="logo-texto"><strong>Sawaru</strong> <span>Massoterapia & Acupuntura</span></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+        <span aria-hidden="true"></span>
+      </button>
+
+      <nav class="nav-principal" id="menu-principal" aria-label="Navegação principal">
+        <a href="#topo" class="ativo">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#terapias">Terapias</a>
+        <a href="#equipe">Equipe</a>
+        <a href="#investimento">Investimento</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="header-acoes">
+        <a class="btn btn--dourado btn--pequeno" href="https://wa.me/556191550963?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20sess%C3%A3o%20na%20Sawaru." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.5 2 2 6.49 2 12c0 1.85.49 3.66 1.41 5.25L2 22l4.9-1.28A9.94 9.94 0 0 0 12 22h.04c5.5 0 10-4.49 10-10S17.54 2 12.04 2zm0 18.16a8.2 8.2 0 0 1-4.17-1.14l-.3-.18-2.91.76.78-2.84-.2-.29a8.13 8.13 0 0 1-1.25-4.35c0-4.5 3.67-8.16 8.19-8.16 2.19 0 4.24.85 5.78 2.39a8.1 8.1 0 0 1 2.39 5.78c0 4.5-3.67 8.03-8.21 8.03zm4.5-6.14c-.25-.13-1.46-.72-1.69-.8-.23-.08-.39-.13-.56.13-.16.25-.64.8-.78.97-.15.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.74-.45-1.24-1-1.39-1.18-.15-.18-.16-.35-.02-.48.13-.13.29-.34.43-.5.15-.17.2-.29.29-.48.1-.19.05-.35-.02-.48-.08-.13-.56-1.34-.76-1.83-.2-.48-.4-.42-.56-.43h-.48c-.16 0-.43.06-.65.29-.23.23-.87.85-.87 2.07s.89 2.4 1.01 2.56c.13.16 1.74 2.66 4.22 3.73.59.25 1.05.4 1.41.51.59.19 1.13.16 1.56.1.47-.07 1.46-.6 1.67-1.17.2-.58.2-1.07.14-1.17-.06-.1-.23-.16-.48-.29z"/></svg>
+          Agendar no WhatsApp
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" aria-labelledby="titulo-hero">
+      <picture><source srcset="assets/images/hero-sawaru.webp" type="image/webp"><img class="hero-imagem" src="assets/images/hero-sawaru.jpg" alt="Maca preparada para sessão de massagem em espaço de bem-estar da Sawaru" fetchpriority="high" width="1800" height="1100"></picture>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="container hero-conteudo">
+        <span class="hero-eyebrow">Massoterapia & Acupuntura em Brasília</span>
+        <h1 id="titulo-hero">Aqui, corpo e mente <em>voltam ao seu ritmo.</em></h1>
+        <p class="lead">Massagens e acupuntura em um refúgio tranquilo na Asa Norte, Brasília. Do japonês, Sawaru quer dizer tocar com as mãos e sentir — é assim que cada atendimento começa.</p>
+        <div class="hero-acoes">
+          <a class="btn btn--dourado" href="https://wa.me/556191550963?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20sess%C3%A3o%20na%20Sawaru." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37s-1.04 1.02-1.04 2.48 1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.09 4.48.71.3 1.26.48 1.69.62.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.4.25-.7.25-1.29.17-1.41-.08-.12-.27-.19-.58-.32zM12.04 2C6.5 2 2 6.49 2 12c0 1.85.49 3.66 1.41 5.25L2 22l4.9-1.28A9.94 9.94 0 0 0 12 22h.04c5.5 0 10-4.49 10-10S17.54 2 12.04 2z"/></svg>
+            Falar com a gente
+          </a>
+          <a class="btn btn--branco" href="#terapias">Conhecer as terapias</a>
+        </div>
+        <div class="hero-selo">
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> Atendimento personalizado</div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v18M5 7c2 2 4 2 7 0s5-2 7 0M5 12c2 2 4 2 7 0s5-2 7 0M5 17c2 2 4 2 7 0s5-2 7 0"/></svg> Terapias integrativas</div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Aberto todos os dias</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BARRA DE CONFIANÇA ==================== -->
+    <section class="barra-confiance" aria-label="Diferenciais da Sawaru">
+      <div class="container">
+        <div class="item"><strong>Desde 2010</strong><span>em massoterapia</span></div>
+        <div class="item"><strong>+14 terapias</strong><span>corporais e energéticas</span></div>
+        <div class="item"><strong>9h às 21h</strong><span>todos os dias</span></div>
+        <div class="item"><strong>Asa Norte</strong><span>Brasília, DF</span></div>
+      </div>
+    </section>
+
+    <!-- ==================== SOBRE ==================== -->
+    <section class="section" id="sobre" aria-labelledby="titulo-sobre">
+      <div class="container servico-detalhe">
+        <div class="cabecalho-secao texto-centro">
+          <span class="etiqueta">Mais sobre a Sawaru</span>
+          <h2 id="titulo-sobre">Por que Sawaru?</h2>
+          <p>Um refúgio para ouvir o corpo, aquietar os pensamentos e reencontrar o equilíbrio.</p>
+        </div>
+        <div>
+          <picture><source srcset="assets/images/ambiente-sawaru.webp" type="image/webp"><img class="imagem-destaque" src="assets/images/ambiente-sawaru.jpg" alt="Ambiente de atendimento da Sawaru em Brasília" loading="lazy" width="1200" height="800" decoding="async"></picture>
+          <p>No coração de Brasília, a Sawaru é um oásis de calma. Cuidar do corpo faz mais sentido quando o lugar acolhe, silencia e convida a desacelerar — por isso cada atendimento acontece em um ambiente sereno.</p>
+          <h3>O cuidado começa pela escuta</h3>
+          <p>Estamos aqui para ajudar você a se sentir bem, com técnicas escolhidas para cada objetivo e com o poder simples do relaxamento. É cuidado para o corpo e descanso para a mente, no mesmo lugar.</p>
+          <p>O nome vem do japonês e quer dizer <strong>tocar com as mãos, sentir</strong>. É essa atenção presente que levamos à maca, em cada sessão.</p>
+        </div>
+        <aside class="caixa-lateral" aria-label="Proposta da Sawaru">
+          <span class="preco-label">Nossa proposta</span>
+          <p class="preco">Cuidado natural</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Experiência verdadeira em terapias e bem-estar</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Um plano feito para o seu momento</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Calma como parte do tratamento</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Massoterapia e acupuntura</li>
+          </ul>
+          <a class="btn btn--whatsapp" href="https://wa.me/556191550963?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20sess%C3%A3o%20na%20Sawaru." target="_blank" rel="noopener">Agendar uma conversa</a>
+          <small>Conte como está se sentindo e escolhemos juntos o melhor caminho.</small>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== TERAPIAS ==================== -->
+    <section class="section section--creme" id="terapias" aria-labelledby="titulo-terapias">
+      <div class="container">
+        <div class="cabecalho-secao texto-centro">
+          <span class="etiqueta">O que fazemos</span>
+          <h2 id="titulo-terapias">Terapias para corpo e mente</h2>
+          <p>Massagens, acupuntura e práticas complementares para você escolher com calma. Cada sessão é ajustada ao que o seu corpo pede.</p>
+        </div>
+
+        <div class="grade-servicos">
+          <article class="card-servico">
+            <div class="imagem"><picture><source srcset="assets/images/massagem-terapeutica.webp" type="image/webp"><img src="assets/images/massagem-terapeutica.jpg" alt="Sessão de massagem terapêutica na Sawaru" loading="lazy" width="1200" height="800" decoding="async"></picture></div>
+            <div class="corpo">
+              <span class="numero">01 / Corpo</span>
+              <h3>Massagem Terapêutica</h3>
+              <p>Toque técnico nos tecidos, membros e articulações para soltar tensões, ativar a circulação e acalmar.</p>
+              <a class="link-card" href="#massagem-terapeutica">Saiba mais <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+
+          <article class="card-servico">
+            <div class="imagem"><picture><source srcset="assets/images/acupuntura-classica.webp" type="image/webp"><img src="assets/images/acupuntura-classica.jpg" alt="Agulhas de acupuntura preparadas para sessão" loading="lazy" width="1200" height="800" decoding="async"></picture></div>
+            <div class="corpo">
+              <span class="numero">02 / Equilíbrio</span>
+              <h3>Acupuntura Clássica</h3>
+              <p>Agulhas muito finas em pontos escolhidos da medicina chinesa, para liberar a energia e devolver o equilíbrio.</p>
+              <a class="link-card" href="#acupuntura">Saiba mais <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+
+          <article class="card-servico">
+            <div class="imagem"><picture><source srcset="assets/images/pedras-quentes.webp" type="image/webp"><img src="assets/images/pedras-quentes.jpg" alt="Pedras quentes usadas em terapia corporal" loading="lazy" width="1200" height="800" decoding="async"></picture></div>
+            <div class="corpo">
+              <span class="numero">03 / Relaxamento</span>
+              <h3>Pedras Quentes</h3>
+              <p>O calor das pedras aquecidas envolve o corpo e conduz a um relaxamento profundo.</p>
+              <a class="link-card" href="#terapias-lista">Ver terapias <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+
+          <article class="card-servico">
+            <div class="imagem"><picture><source srcset="assets/images/reflexologia-podal.webp" type="image/webp"><img src="assets/images/reflexologia-podal.jpg" alt="Sessão de reflexologia podal" loading="lazy" width="1200" height="800" decoding="async"></picture></div>
+            <div class="corpo">
+              <span class="numero">04 / Pés</span>
+              <h3>Reflexologia Podal</h3>
+              <p>Toque suave e preciso nos pontos reflexos dos pés — um descanso que começa por baixo.</p>
+              <a class="link-card" href="#terapias-lista">Ver terapias <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+
+          <article class="card-servico">
+            <div class="imagem"><picture><source srcset="assets/images/massagem-relaxante.webp" type="image/webp"><img src="assets/images/massagem-relaxante.jpg" alt="Massagem relaxante em sala da Sawaru" loading="lazy" width="1200" height="800" decoding="async"></picture></div>
+            <div class="corpo">
+              <span class="numero">05 / Relaxamento</span>
+              <h3>Massagem Relaxante</h3>
+              <p>Movimentos leves que desafogam a mente, soltam a tensão e devolvem o ritmo lento.</p>
+              <a class="link-card" href="#terapias-lista">Ver terapias <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+
+          <article class="card-servico">
+            <div class="imagem"><picture><source srcset="assets/images/drenagem-linfatica.webp" type="image/webp"><img src="assets/images/drenagem-linfatica.jpg" alt="Terapia corporal de drenagem linfática" loading="lazy" width="1200" height="800" decoding="async"></picture></div>
+            <div class="corpo">
+              <span class="numero">06 / Corpo</span>
+              <h3>Drenagem Linfática</h3>
+              <p>Movimentos ritmados e delicados, para sentir o corpo mais leve.</p>
+              <a class="link-card" href="#terapias-lista">Ver terapias <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="terapias-lista" aria-labelledby="titulo-corpo">
+      <div class="container">
+        <div class="cabecalho-secao texto-centro">
+          <span class="etiqueta">Terapias corporais</span>
+          <h2 id="titulo-corpo">Cuide do corpo com técnicas variadas</h2>
+          <p>Venha para uma sessão avulsa ou monte com a gente um plano que acompanhe o seu ritmo.</p>
+        </div>
+        <div class="grade-3">
+          <div class="painel"><div class="num">01</div><h3>Massagem Terapêutica</h3><p>Toque preciso nos tecidos moles, membros e articulações.</p></div>
+          <div class="painel"><div class="num">02</div><h3>Massagem Relaxante</h3><p>Movimentos leves para soltar o que pesa e descansar de verdade.</p></div>
+          <div class="painel"><div class="num">03</div><h3>Pedras Quentes</h3><p>Calor e pressão das pedras em uma experiência que acalma fundo.</p></div>
+          <div class="painel"><div class="num">04</div><h3>Reflexologia Podal</h3><p>As mãos encontram os pontos reflexos dos pés.</p></div>
+          <div class="painel"><div class="num">05</div><h3>Massagem Ayurvédica</h3><p>Óleos e manobras da medicina tradicional indiana.</p></div>
+          <div class="painel"><div class="num">06</div><h3>Shiatsu</h3><p>Pressão cadenciada em pontos do corpo, herança do Japão.</p></div>
+          <div class="painel"><div class="num">07</div><h3>Drenagem Linfática</h3><p>Gestos suaves e direcionados que ajudam o sistema linfático.</p></div>
+          <div class="painel"><div class="num">08</div><h3>Bambuterapia</h3><p>Bastões de bambu de vários tamanhos, com pressões diferentes.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--creme" aria-labelledby="titulo-acupuntura-lista">
+      <div class="container">
+        <div class="cabecalho-secao texto-centro">
+          <span class="etiqueta">Acupuntura e terapias complementares</span>
+          <h2 id="titulo-acupuntura-lista">Equilíbrio energético e bem-estar</h2>
+          <p>Práticas da medicina chinesa e terapias integrativas, conduzidas uma a uma com atenção.</p>
+        </div>
+        <div class="grade-3">
+          <div class="painel"><div class="num">01</div><h3>Acupuntura Clássica</h3><p>Agulhas finas que ajudam a energia a circular sem impedimentos.</p></div>
+          <div class="painel"><div class="num">02</div><h3>Eletroacupuntura</h3><p>Acupuntura com um estímulo elétrico leve nas agulhas.</p></div>
+          <div class="painel"><div class="num">03</div><h3>Acupressão</h3><p>A pressão das mãos nos pontos de acupuntura, sem agulhas.</p></div>
+          <div class="painel"><div class="num">04</div><h3>Moxaterapia</h3><p>O calor da moxa nos pontos, recurso tradicional da medicina chinesa.</p></div>
+          <div class="painel"><div class="num">05</div><h3>Ventosaterapia</h3><p>Ventosas para movimentar a circulação e soltar tensões.</p></div>
+          <div class="painel"><div class="num">06</div><h3>Acupuntura Auricular</h3><p>Pontos reflexos da orelha estimulados com agulhas ou sementes.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== MASSAGEM TERAPÊUTICA ==================== -->
+    <section class="section" id="massagem-terapeutica" aria-labelledby="titulo-massagem">
+      <div class="container servico-detalhe">
+        <div class="cabecalho-secao texto-centro"><h2 id="titulo-massagem">O que é a massagem terapêutica?</h2></div>
+        <div>
+          <picture><source srcset="assets/images/massagem-terapeutica.webp" type="image/webp"><img class="imagem-destaque" src="assets/images/massagem-terapeutica.jpg" alt="Profissional realizando massagem terapêutica na Sawaru" loading="lazy" width="1200" height="800" decoding="async"></picture>
+          <p>Na massagem terapêutica, as mãos trabalham os tecidos moles, os membros e as articulações. As manobras convidam o corpo a relaxar, melhoram a circulação, diminuem o estresse e também podem favorecer a saúde mental e a prevenção de doenças.</p>
+          <h3>Mais do que um momento de descanso</h3>
+          <p>A massoterapia reúne técnicas próprias para cuidar do corpo e do bem-estar. Por isso, escolhemos as manobras a partir do que você sente e do resultado que deseja alcançar.</p>
+          <p>Cada sessão segue o seu ritmo, com atenção ao seu corpo e ao seu conforto.</p>
+        </div>
+        <aside class="caixa-lateral" aria-label="Informações do serviço">
+          <span class="preco-label">Sobre o atendimento</span>
+          <p class="preco">Sob medida para você</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Toque nos tecidos moles do corpo</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Técnicas escolhidas para cada caso</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Um plano feito para o seu momento</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Pode andar junto com outras terapias</li>
+          </ul>
+          <a class="btn btn--whatsapp" href="https://wa.me/556191550963?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20massagem%20terap%C3%AAutica." target="_blank" rel="noopener">Agendar massagem</a>
+          <small>Duração e valores informados no agendamento.</small>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== ACUPUNTURA ==================== -->
+    <section class="section section--creme" id="acupuntura" aria-labelledby="titulo-acupuntura">
+      <div class="container servico-detalhe">
+        <div class="cabecalho-secao texto-centro"><h2 id="titulo-acupuntura">O que é a acupuntura clássica?</h2></div>
+        <div>
+          <picture><source srcset="assets/images/acupuntura-classica.webp" type="image/webp"><img class="imagem-destaque" src="assets/images/acupuntura-classica.jpg" alt="Agulhas preparadas para sessão de acupuntura clássica" loading="lazy" width="1200" height="800" decoding="async"></picture>
+          <p>Vinda da China, a acupuntura usa agulhas bem finas em pontos específicos do corpo para fortalecer a imunidade e auxiliar no cuidado com questões emocionais e físicas, como sinusite, asma, enxaqueca e artrite.</p>
+          <h3>O que se busca com o tratamento</h3>
+          <p>A ideia é devolver o equilíbrio ao corpo, deixar a energia circular com mais liberdade e ativar efeitos analgésicos e anti-inflamatórios.</p>
+          <p>Os pontos são definidos após avaliação e conversa sobre o que você quer tratar.</p>
+        </div>
+        <aside class="caixa-lateral" aria-label="Informações do serviço">
+          <span class="preco-label">Sobre o atendimento</span>
+          <p class="preco">Avaliação individual</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Agulhas finas em pontos escolhidos</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Equilíbrio e fluxo de energia</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Sessões conforme o que você precisa</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Também pode ser feita na orelha</li>
+          </ul>
+          <a class="btn btn--whatsapp" href="https://wa.me/556191550963?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20acupuntura." target="_blank" rel="noopener">Agendar acupuntura</a>
+          <small>Duração e valores informados no agendamento.</small>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== COMO FUNCIONA ==================== -->
+    <section class="section" aria-labelledby="titulo-etapas">
+      <div class="container">
+        <div class="cabecalho-secao texto-centro">
+          <span class="etiqueta">Procedimento</span>
+          <h2 id="titulo-etapas">Como funciona o atendimento na Sawaru</h2>
+          <p>Da primeira conversa às últimas orientações, tudo acontece com calma, sem pressa.</p>
+        </div>
+        <div class="etapas-lista">
+          <article class="etapa">
+            <div class="etapa-imagem"><picture><source srcset="assets/images/massagem-maos.webp" type="image/webp"><img src="assets/images/massagem-maos.jpg" alt="Profissional recebendo cliente para atendimento" loading="lazy" width="1000" height="750" decoding="async"></picture></div>
+            <div class="etapa-corpo"><span class="etapa-num">1</span><h3>Conversa e escuta</h3><p>Você conta o que sente e o que espera, e a gente explica como trabalha. Antes de qualquer toque, há escuta.</p><span class="duracao">Antes de começar</span></div>
+          </article>
+          <article class="etapa">
+            <div class="etapa-imagem"><picture><source srcset="assets/images/pressure-point.webp" type="image/webp"><img src="assets/images/pressure-point.jpg" alt="Detalhe de manobras de pressão durante massagem" loading="lazy" width="1000" height="750" decoding="async"></picture></div>
+            <div class="etapa-corpo"><span class="etapa-num">2</span><h3>Escolha da terapia</h3><p>Juntos escolhemos a técnica — ou a mistura delas — que faz sentido para o seu momento.</p><span class="duracao">Plano individual</span></div>
+          </article>
+          <article class="etapa">
+            <div class="etapa-imagem"><picture><source srcset="assets/images/massagem-facial.webp" type="image/webp"><img src="assets/images/massagem-facial.jpg" alt="Sessão de massagem facial em andamento" loading="lazy" width="1000" height="750" decoding="async"></picture></div>
+            <div class="etapa-corpo"><span class="etapa-num">3</span><h3>Sessão de cuidado</h3><p>A terapia acontece em um ambiente sereno, com cuidado com o seu conforto do começo ao fim.</p><span class="duracao">No dia do atendimento</span></div>
+          </article>
+          <article class="etapa">
+            <div class="etapa-imagem"><picture><source srcset="assets/images/produtos-banho.webp" type="image/webp"><img src="assets/images/produtos-banho.jpg" alt="Produtos e detalhes de cuidado do spa" loading="lazy" width="1000" height="750" decoding="async"></picture></div>
+            <div class="etapa-corpo"><span class="etapa-num">4</span><h3>Orientações finais</h3><p>Terminamos com dicas simples para você seguir cuidando de si até o próximo encontro.</p><span class="duracao">Depois da sessão</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FOTOS ==================== -->
+    <section class="section section--creme" aria-labelledby="titulo-fotos">
+      <div class="container">
+        <div class="cabecalho-secao texto-centro">
+          <span class="etiqueta">Nossa estrutura</span>
+          <h2 id="titulo-fotos">Fotos da Sawaru em Brasília</h2>
+          <p>Um olhar sobre o espaço, as mãos e os pequenos detalhes que fazem parte do cuidado.</p>
+        </div>
+        <div class="fotos-servico galeria-clinica">
+          <figure><div class="quadro-foto"><picture><source srcset="assets/images/ambiente-sawaru.webp" type="image/webp"><img src="assets/images/ambiente-sawaru.jpg" alt="Ambiente de atendimento da Sawaru, tranquilo e acolhedor" loading="lazy" width="1200" height="800" decoding="async"></picture></div><figcaption>O espaço — silencioso, acolhedor, feito para cuidar.</figcaption></figure>
+          <figure><div class="quadro-foto"><picture><source srcset="assets/images/pressure-point.webp" type="image/webp"><img src="assets/images/pressure-point.jpg" alt="Manobras de massagem terapêutica sendo aplicadas" loading="lazy" width="1200" height="800" decoding="async"></picture></div><figcaption>Massagem terapêutica — toque técnico e presente.</figcaption></figure>
+          <figure><div class="quadro-foto"><picture><source srcset="assets/images/massagem-facial.webp" type="image/webp"><img src="assets/images/massagem-facial.jpg" alt="Massagem facial durante atendimento na Sawaru" loading="lazy" width="1200" height="800" decoding="async"></picture></div><figcaption>Massagem facial — um tempo só para o rosto.</figcaption></figure>
+          <figure><div class="quadro-foto"><picture><source srcset="assets/images/produtos-banho.webp" type="image/webp"><img src="assets/images/produtos-banho.jpg" alt="Produtos de cuidado e higiene do spa" loading="lazy" width="1000" height="750" decoding="async"></picture></div><figcaption>Detalhes — higiene e carinho em cada atendimento.</figcaption></figure>
+          <figure><div class="quadro-foto"><picture><source srcset="assets/images/galeria-sawaru.webp" type="image/webp"><img src="assets/images/galeria-sawaru.jpg" alt="Momentos e tratamentos oferecidos pela Sawaru" loading="lazy" width="1200" height="800" decoding="async"></picture></div><figcaption>Tratamentos — bem-estar com calma, em Brasília.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FRASE DA MARCA ==================== -->
+    <section class="section" aria-labelledby="titulo-frase">
+      <div class="container">
+        <div class="cabecalho-secao texto-centro">
+          <span class="etiqueta">O significado do nome</span>
+          <h2 id="titulo-frase">O cuidado começa no toque</h2>
+        </div>
+        <div class="citacao-destaque">
+          <blockquote>“Tocar com as mãos, sentir.”</blockquote>
+          <cite>Sawaru — do japonês</cite>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EQUIPE ==================== -->
+    <section class="section section--creme" id="equipe" aria-labelledby="titulo-equipe">
+      <div class="container servico-detalhe">
+        <div class="cabecalho-secao texto-centro">
+          <span class="etiqueta">Nossa equipe</span>
+          <h2 id="titulo-equipe">Rayane França</h2>
+          <p>Anos de prática, ouvidos atentos e um cuidado que respeita o seu ritmo.</p>
+        </div>
+        <div>
+          <picture><source srcset="assets/images/rayane-franca.webp" type="image/webp"><img class="imagem-destaque" src="assets/images/rayane-franca.jpg" alt="Rayane França, profissional de massoterapia e acupuntura da Sawaru" loading="lazy" width="800" height="800" decoding="async"></picture>
+          <p>Rayane França começou na massoterapia em 2010, depois de se formar no SENAC-DF. De lá para cá, dedicou mais de uma década ao bem-estar e construiu um repertório amplo de abordagens terapêuticas.</p>
+          <h3>Cada pessoa, um caminho diferente</h3>
+          <p>O primeiro passo de Rayane é entender quem está na sua frente. A partir dessa escuta, ela monta um plano que pode ir do alívio de uma dor específica a um relaxamento mais profundo. Não existe sessão pronta: existe o que cada pessoa precisa naquele dia.</p>
+          <p>Ela também estudou Medicina Chinesa na ENAC (Escola Nacional de Acupuntura), o que aprofunda seu trabalho com o equilíbrio energético e o cuidado integral.</p>
+        </div>
+        <aside class="caixa-lateral" aria-label="Formação e técnicas">
+          <span class="preco-label">Formação e técnicas</span>
+          <p class="preco">Desde 2010</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Massoterapia — SENAC-DF</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Medicina Chinesa — ENAC</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Massagem relaxante e terapêutica</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Pedras quentes e reflexologia podal</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Massagem ayurvédica e shiatsu</li>
+          </ul>
+          <a class="btn btn--whatsapp" href="https://wa.me/556191550963?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20sess%C3%A3o%20com%20a%20Rayane." target="_blank" rel="noopener">Agendar com a Rayane</a>
+          <small>Escolhemos a terapia juntos, no seu tempo.</small>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== INVESTIMENTO ==================== -->
+    <section class="section" id="investimento" aria-labelledby="titulo-investimento">
+      <div class="container area-valores">
+        <div class="cabecalho-secao texto-centro">
+          <span class="etiqueta">Investimento</span>
+          <h2 id="titulo-investimento">Cuidar de si é um investimento</h2>
+          <p>Reservar um tempo para si é um investimento na sua saúde e na qualidade de vida.</p>
+        </div>
+        <div class="tabela-scroll">
+          <table class="tabela-valores">
+            <caption>Sessões avulsas — valores publicados no site da Sawaru</caption>
+            <thead><tr><th>Duração</th><th>Valor (R$)</th></tr></thead>
+            <tbody>
+              <tr><td>30 minutos</td><td class="col-valor">R$ 90,00</td></tr>
+              <tr><td>60 minutos</td><td class="col-valor">R$ 150,00</td></tr>
+              <tr><td>90 minutos</td><td class="col-valor">R$ 210,00</td></tr>
+              <tr><td>120 minutos</td><td class="col-valor">R$ 300,00</td></tr>
+            </tbody>
+          </table>
+
+          <table class="tabela-valores">
+            <caption>Pacotes de 60 minutos — valores publicados no site da Sawaru</caption>
+            <thead><tr><th>Pacote</th><th>Valor (R$)</th></tr></thead>
+            <tbody>
+              <tr><td>4 sessões</td><td class="col-valor">R$ 540,00</td></tr>
+              <tr><td>6 sessões</td><td class="col-valor">R$ 765,00</td></tr>
+              <tr><td>8 sessões</td><td class="col-valor">R$ 960,00</td></tr>
+              <tr><td>10 sessões</td><td class="col-valor">R$ 1.200,00</td></tr>
+            </tbody>
+          </table>
+
+          <table class="tabela-valores">
+            <caption>Pacotes de 90 minutos — valores publicados no site da Sawaru</caption>
+            <thead><tr><th>Pacote</th><th>Valor (R$)</th></tr></thead>
+            <tbody>
+              <tr><td>4 sessões</td><td class="col-valor">R$ 756,00</td></tr>
+              <tr><td>6 sessões</td><td class="col-valor">R$ 1.171,00</td></tr>
+              <tr><td>8 sessões</td><td class="col-valor">R$ 1.344,00</td></tr>
+              <tr><td>10 sessões</td><td class="col-valor">R$ 1.680,00</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="aviso-valores">Valores conforme a tabela publicada no site original da Sawaru. Você pode escolher atendimentos avulsos ou pacotes e variar as terapias em cada sessão. Confira a disponibilidade pelo WhatsApp.</p>
+        <div class="texto-centro" style="margin-top:24px"><a class="btn btn--verde" href="https://wa.me/556191550963?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20valores%20e%20pacotes." target="_blank" rel="noopener">Consultar valores e pacotes</a></div>
+      </div>
+    </section>
+
+    <!-- ==================== DIFERENCIAIS ==================== -->
+    <section class="section section--creme" aria-labelledby="titulo-diferenciais">
+      <div class="container">
+        <div class="cabecalho-secao texto-centro">
+          <span class="etiqueta">Por que escolher a Sawaru</span>
+          <h2 id="titulo-diferenciais">Um espaço feito para desacelerar</h2>
+          <p>Técnicas com propósito e o benefício simples de poder relaxar.</p>
+        </div>
+        <div class="grade-diferenciais">
+          <div class="diferencial">
+            <div class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg></div>
+            <h3>Atendimento individual</h3>
+            <p>Nada de protocolo pronto: a sessão é pensada para o que você sente.</p>
+          </div>
+          <div class="diferencial">
+            <div class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg></div>
+            <h3>Equipe formada</h3>
+            <p>Massoterapia e Medicina Chinesa com anos de prática e aprendizado contínuo.</p>
+          </div>
+          <div class="diferencial">
+            <div class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 18h16M6 18V9l6-5 6 5v9M10 18v-5h4v5"/></svg></div>
+            <h3>Ambiente acolhedor</h3>
+            <p>Um lugar calmo e acolhedor, para que o cuidado faça efeito de verdade.</p>
+          </div>
+          <div class="diferencial">
+            <div class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <h3>Aberto todos os dias</h3>
+            <p>Todos os dias, das 9h às 21h, na Asa Norte em Brasília.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FAQ ==================== -->
+    <section class="section" id="faq" aria-labelledby="titulo-faq">
+      <div class="container">
+        <div class="cabecalho-secao texto-centro">
+          <span class="etiqueta">Dúvidas frequentes</span>
+          <h2 id="titulo-faq">Dúvidas frequentes</h2>
+          <p>Se algo ficou sem resposta, escreva para a gente pelo WhatsApp.</p>
+        </div>
+        <div class="faq-lista">
+          <div class="faq-item">
+            <button class="faq-pergunta" type="button" aria-expanded="false">O que significa Sawaru? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+            <div class="faq-resposta"><p>Do japonês, Sawaru quer dizer tocar com as mãos e sentir. É isso que guia a equipe: presença, escuta e toque consciente em cada atendimento.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-pergunta" type="button" aria-expanded="false">Quais terapias são oferecidas na Sawaru? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+            <div class="faq-resposta"><p>Para o corpo: massagem terapêutica, relaxante, pedras quentes, reflexologia podal, massagem ayurvédica, shiatsu, drenagem linfática e bambuterapia. Para o equilíbrio: acupuntura clássica, eletroacupuntura, acupressão, moxaterapia, ventosaterapia e acupuntura auricular.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-pergunta" type="button" aria-expanded="false">Preciso escolher a terapia antes de agendar? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+            <div class="faq-resposta"><p>Não precisa decidir antes. Conte pelo WhatsApp o que você procura e a escolha é feita junto, com calma.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-pergunta" type="button" aria-expanded="false">Qual é o horário de funcionamento? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+            <div class="faq-resposta"><p>A Sawaru atende todos os dias, das 9h às 21h.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-pergunta" type="button" aria-expanded="false">Onde fica a Sawaru? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+            <div class="faq-resposta"><p>Na Asa Norte, Brasília/DF: SRTV/Norte QD.702, Conjunto P, Sala 1041, CEP 70719-900.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-pergunta" type="button" aria-expanded="false">Como faço para agendar uma sessão? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+            <div class="faq-resposta"><p>Use um dos botões de WhatsApp ou preencha o formulário. O dia e o horário são confirmados pelo WhatsApp.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTATO ==================== -->
+    <section class="section section--creme" id="contato" aria-labelledby="titulo-contato">
+      <div class="container contato-grid">
+        <div class="cabecalho-secao texto-centro"><span class="etiqueta">Informações</span><h2 id="titulo-contato">Venha nos encontrar</h2></div>
+        <div>
+          <div class="info-contato">
+            <div class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><h3>Endereço</h3><p>SRTV/Norte QD.702, Conjunto P, Sala 1041<br>Asa Norte, Brasília/DF<br>CEP 70719-900</p></div>
+          </div>
+
+          <div class="info-contato">
+            <div class="icone"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.5 2 2 6.49 2 12c0 1.85.49 3.66 1.41 5.25L2 22l4.9-1.28A9.94 9.94 0 0 0 12 22h.04c5.5 0 10-4.49 10-10S17.54 2 12.04 2zm5.75 14.12c-.24.68-1.43 1.31-2 1.4-.51.07-1.16.1-1.87-.12-.43-.14-.98-.32-1.69-.62-2.99-1.28-4.94-4.28-5.09-4.48-.15-.2-1.22-1.68-1.22-3.08s.81-2.25 1.04-2.48c.27-.3.59-.37.79-.37h.57c.18 0 .42.03.67.51.25.59.84 2.05.92 2.2.08.15.12.32.02.52-.1.2-.15.32-.3.5-.15.18-.32.4-.45.53-.15.15-.3.31-.13.61.17.3.77 1.28 1.66 2.07 1.14 1.02 2.1 1.33 2.4 1.48.3.15.48.13.65-.07.17-.2.74-.87.94-1.17.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.31.13.5.2.58.32.08.12.08.71-.17 1.41z"/></svg></div>
+            <div><h3>WhatsApp e telefone</h3><p><a href="https://wa.me/556191550963" target="_blank" rel="noopener" style="color:var(--verde);font-weight:600;">(61) 99155-0963</a><br>Escolha o melhor horário com a gente pelo WhatsApp</p></div>
+          </div>
+
+          <div class="info-contato">
+            <div class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <div><h3>Horários de atendimento</h3><p>Todos os dias: 09h às 21h</p></div>
+          </div>
+
+          <div class="info-contato">
+            <div class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></div>
+            <div><h3>E-mail</h3><p><a class="link-contato" href="mailto:sawaruspa@gmail.com?subject=Contato%20pelo%20site%20Sawaru">sawaruspa@gmail.com<small>Clique para abrir seu e-mail →</small></a></p></div>
+          </div>
+
+          <div class="info-contato">
+            <div class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></div>
+            <div><h3>Instagram</h3><p><a class="link-contato" href="https://www.instagram.com/sawaruspa/" target="_blank" rel="noopener">@sawaruspa<small>Ver perfil e fotos →</small></a></p></div>
+          </div>
+
+          <a class="btn btn--whatsapp" href="https://wa.me/556191550963?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20sess%C3%A3o%20na%20Sawaru." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+
+          <div class="mapa">
+            <iframe title="Mapa de localização da Sawaru na Asa Norte, Brasília" src="https://www.google.com/maps?q=SRTVN+QD+702+Conj+P+Sala+1041+Asa+Norte+Bras%C3%ADlia&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+          <a class="btn btn--contorno btn--pequeno como-chegar" href="https://maps.app.goo.gl/xp1EEy9Cqzrv6cQL9" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="width:16px;height:16px;"><path d="M3 11l19-9-9 19-2-8-8-2z"/></svg>
+            Como chegar (Google Maps)
+          </a>
+        </div>
+
+        <div class="painel" style="padding:40px 34px;">
+          <span class="etiqueta">Ou escreva para nós</span>
+          <h3 style="font-size:1.5rem; text-align:center;">Envie sua mensagem</h3>
+          <p class="muted" style="font-size:.92rem;margin-bottom:26px;">Preencha os campos. O site abre o WhatsApp com a mensagem pronta.</p>
+          <form class="formulario" id="formulario-contato">
+            <label for="nome">Seu nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Como podemos te chamar?" required autocomplete="name">
+
+            <label for="telefone">Telefone / WhatsApp</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="(61) 99999-9999" required autocomplete="tel" inputmode="tel">
+
+            <div class="formulario-linha">
+              <div>
+                <label for="dia">Dia desejado <small>(opcional)</small></label>
+                <input type="date" id="dia" name="dia">
+              </div>
+              <div>
+                <label for="horario">Horário desejado <small>(opcional)</small></label>
+                <input type="time" id="horario" name="horario">
+              </div>
+            </div>
+
+            <label for="servico">Terapia de interesse</label>
+            <select id="servico" name="servico" required>
+              <option value="">Selecione uma terapia</option>
+              <option value="Massagem terapêutica">Massagem terapêutica</option>
+              <option value="Acupuntura clássica">Acupuntura clássica</option>
+              <option value="Massagem relaxante">Massagem relaxante</option>
+              <option value="Pedras quentes">Pedras quentes</option>
+              <option value="Reflexologia podal">Reflexologia podal</option>
+              <option value="Drenagem linfática">Drenagem linfática</option>
+              <option value="Shiatsu">Shiatsu</option>
+              <option value="Outra terapia / dúvida geral">Outra terapia / dúvida geral</option>
+            </select>
+
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" placeholder="Conte como podemos ajudar você..." required></textarea>
+
+            <button class="btn btn--verde" type="submit">Enviar pelo WhatsApp</button>
+          </form>
+          <a class="btn btn--whatsapp contato-direto" href="https://wa.me/556191550963?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20sess%C3%A3o%20na%20Sawaru.%20Pode%20me%20dizer%20os%20hor%C3%A1rios%20dispon%C3%ADveis%3F" target="_blank" rel="noopener">Prefiro falar agora no WhatsApp</a>
+          <p class="muted" style="font-size:.75rem;margin:14px 0 0;text-align:center;">A mensagem é aberta no WhatsApp para você finalizar o envio.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== RODAPÉ ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a class="logo" href="#topo" aria-label="Sawaru — Massoterapia & Acupuntura, voltar ao início">
+          <span class="logo-marca" aria-hidden="true"><picture><source srcset="assets/images/logo-sawaru.webp" type="image/webp"><img src="assets/images/logo-sawaru.jpg" alt="" width="44" height="44"></picture></span>
+          <span class="logo-texto"><strong>Sawaru</strong> <span>Massoterapia & Acupuntura</span></span>
+        </a>
+        <p class="footer-texto">Um refúgio de bem-estar na Asa Norte, Brasília. Toque com as mãos, sinta.</p>
+      </div>
+      <nav class="footer-links" aria-label="Links do rodapé">
+        <a href="#sobre">Sobre</a>
+        <a href="#terapias">Terapias</a>
+        <a href="#equipe">Equipe</a>
+        <a href="#investimento">Investimento</a>
+        <a href="#faq">Dúvidas</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <div class="footer-contato">
+        <div><a href="https://wa.me/556191550963" target="_blank" rel="noopener">(61) 99155-0963</a></div>
+        <div><a href="mailto:sawaruspa@gmail.com?subject=Contato%20pelo%20site%20Sawaru">sawaruspa@gmail.com</a></div>
+        <div><a href="https://www.instagram.com/sawaruspa/" target="_blank" rel="noopener">@sawaruspa</a></div>
+        <div>Todos os dias, das 9h às 21h</div>
+        <div class="social-links" aria-label="Redes e contato">
+          <a href="https://www.instagram.com/sawaruspa/" target="_blank" rel="noopener" aria-label="Abrir Instagram da Sawaru" title="Instagram @sawaruspa">
+            <img src="assets/images/logo-sawaru.jpg" alt="" width="24" height="24" loading="lazy">
+          </a>
+          <a href="mailto:sawaruspa@gmail.com?subject=Contato%20pelo%20site%20Sawaru" aria-label="Enviar e-mail para a Sawaru" title="sawaruspa@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+          </a>
+          <a href="https://wa.me/556191550963" target="_blank" rel="noopener" aria-label="Falar com a Sawaru no WhatsApp" title="WhatsApp (61) 99155-0963">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.5 2 2 6.49 2 12c0 1.85.49 3.66 1.41 5.25L2 22l4.9-1.28A9.94 9.94 0 0 0 12 22h.04c5.5 0 10-4.49 10-10S17.54 2 12.04 2zm5.75 14.12c-.24.68-1.43 1.31-2 1.4-.51.07-1.16.1-1.87-.12-.43-.14-.98-.32-1.69-.62-2.99-1.28-4.94-4.28-5.09-4.48-.15-.2-1.22-1.68-1.22-3.08s.81-2.25 1.04-2.48c.27-.3.59-.37.79-.37h.57c.18 0 .42.03.67.51.25.59.84 2.05.92 2.2.08.15.12.32.02.52-.1.2-.15.32-.3.5-.15.18-.32.4-.45.53-.15.15-.3.31-.13.61.17.3.77 1.28 1.66 2.07 1.14 1.02 2.1 1.33 2.4 1.48.3.15.48.13.65-.07.17-.2.74-.87.94-1.17.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.31.13.5.2.58.32.08.12.08.71-.17 1.41z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-base">
+      <span>©2026 Sawaru. Todos os direitos reservados.</span>
+      <span>Asa Norte, Brasília — DF</span>
+    </div>
+  </footer>
+
+  <!-- Popup fixo: abre o WhatsApp diretamente -->
+  <a class="whatsapp-fixo" href="https://wa.me/556191550963?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20sess%C3%A3o%20na%20Sawaru.%20Pode%20me%20dizer%20os%20valores%20e%20hor%C3%A1rios%20dispon%C3%ADveis%3F" target="_blank" rel="noopener" aria-label="Agende pelo WhatsApp — fale com a gente já">
+    <span class="popup-icone" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.5 2 2 6.49 2 12c0 1.85.49 3.66 1.41 5.25L2 22l4.9-1.28A9.94 9.94 0 0 0 12 22h.04c5.5 0 10-4.49 10-10S17.54 2 12.04 2zm5.75 14.12c-.24.68-1.43 1.31-2 1.4-.51.07-1.16.1-1.87-.12-.43-.14-.98-.32-1.69-.62-2.99-1.28-4.94-4.28-5.09-4.48-.15-.2-1.22-1.68-1.22-3.08s.81-2.25 1.04-2.48c.27-.3.59-.37.79-.37h.57c.18 0 .42.03.67.51.25.59.84 2.05.92 2.2.08.15.12.32.02.52-.1.2-.15.32-.3.5-.15.18-.32.4-.45.53-.15.15-.3.31-.13.61.17.3.77 1.28 1.66 2.07 1.14 1.02 2.1 1.33 2.4 1.48.3.15.48.13.65-.07.17-.2.74-.87.94-1.17.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.31.13.5.2.58.32.08.12.08.71-.17 1.41z"/></svg>
+    </span>
+    <span class="popup-texto">
+      <strong>Agende pelo WhatsApp</strong>
+      <small>Fale com a gente já</small>
+    </span>
+  </a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
