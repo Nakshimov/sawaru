@@ -610,6 +610,112 @@ p { margin: 0 0 16px; }
   color: #b9c2a6;
 }
 
+/* ============================================================
+   Tonalidade da página inicial original:
+   fundo verde-oliva profundo, verde de menu, creme e dourado
+   ============================================================ */
+body { background: var(--verde-escuro); color: #e8ecdc; }
+
+:where(a, button, input, select, textarea):focus-visible { outline-color: var(--dourado-claro); }
+
+/* Cabeçalho verde com navegação creme, como no original */
+.site-header {
+  background: rgba(50, 108, 7, .97);
+  border-bottom: 1px solid rgba(234, 196, 97, .38);
+}
+.site-header.rolado { box-shadow: 0 10px 30px rgba(0, 0, 0, .28); }
+.site-header .logo-texto strong,
+.site-header .menu-toggle { color: var(--creme); }
+.site-header .logo-texto span { color: var(--creme); }
+.site-header .logo-marca { border-color: var(--dourado-claro); }
+.nav-principal a { color: var(--creme); }
+.nav-principal a:hover,
+.nav-principal a.ativo { color: var(--creme); }
+.nav-principal a::after { background: var(--dourado-claro); }
+.nav-principal { background: transparent; }
+@media (max-width: 860px) {
+  .nav-principal { background: var(--verde); border-bottom-color: var(--dourado); }
+  .nav-principal a { border-bottom-color: rgba(238, 232, 216, .22); color: var(--creme); }
+}
+
+/* Botões na paleta do original (verde, creme e dourado) */
+.btn--verde { background: var(--verde); color: var(--creme); border-color: rgba(234,196,97,.45); }
+.btn--verde:hover { background: var(--verde-escuro); }
+.btn--branco { background: var(--creme); color: var(--verde-escuro); }
+.btn--branco:hover { background: var(--dourado-claro); }
+.btn--whatsapp { background: var(--dourado-claro); color: #122a04; }
+.btn--whatsapp:hover { background: #d7ad4f; }
+.btn--contorno { color: var(--dourado-claro); border-color: var(--dourado); }
+.btn--contorno:hover { background: var(--dourado); color: #122a04; }
+
+/* Hero: mesma atmosfera de foto escura e tipografia clara */
+.hero-overlay {
+  background: linear-gradient(180deg, rgba(28,60,4,.62) 0%, rgba(28,60,4,.84) 58%, rgba(28,60,4,.94) 100%);
+}
+.hero h1 { font-weight: 400; letter-spacing: .01em; }
+.hero p.lead { color: #e8ecdc; }
+.barra-confiance { border-bottom: 1px solid rgba(234,196,97,.35); }
+
+/* Seções escuras com texto creme; seções creme mantêm texto verde */
+.section { background: var(--verde-escuro); color: #e8ecdc; }
+.section--creme { background: var(--creme); color: var(--texto); }
+.section :is(h1, h2, h3, h4) { color: var(--creme); font-weight: 400; }
+.section .etiqueta { color: var(--dourado-claro); }
+.section .cabecalho-secao p,
+.section .aviso-valores,
+.section .galeria-clinica figcaption,
+.section .fotos-servico figcaption { color: #cfd6c0; }
+.section--creme :is(h1, h2, h3, h4) { color: var(--verde-escuro); font-weight: 600; }
+.section--creme .etiqueta { color: var(--dourado-escuro); }
+.section--creme .cabecalho-secao p,
+.section--creme .aviso-valores,
+.section--creme .galeria-clinica figcaption,
+.section--creme .fotos-servico figcaption,
+.section--creme .muted { color: var(--muted); }
+
+/* Cartões e caixas claras mantêm texto escuro mesmo dentro de seções escuras */
+.etapa, .caixa-lateral { background: var(--creme); color: var(--texto); }
+.etapa h3, .caixa-lateral h3, .caixa-lateral .preco { color: var(--verde-escuro); }
+.etapa p, .caixa-lateral li, .caixa-lateral small, .caixa-lateral .preco-label { color: var(--muted); }
+.etapa .muted, .formulario .muted { color: var(--muted); }
+.section--creme .btn--contorno { color: var(--verde-escuro); border-color: var(--verde); }
+.section--creme .btn--contorno:hover { background: var(--verde-claro); color: var(--verde-escuro); }
+
+/* Painéis claros para contrastar com o fundo escuro */
+.card-servico, .diferencial, .painel, .faq-item, .beneficio {
+  background: var(--creme); border-color: rgba(164,153,74,.45);
+}
+.section--creme .card-servico,
+.section--creme .diferencial,
+.section--creme .painel,
+.section--creme .faq-item,
+.section--creme .beneficio { background: #fff; }
+.card-servico :is(h3, p),
+.diferencial :is(h3, p),
+.painel :is(h3, p),
+.caixa-lateral :is(h3, p),
+.beneficio p,
+.faq-pergunta,
+.faq-resposta { color: var(--verde-escuro); }
+.card-servico p, .diferencial p, .painel p,
+.beneficio p, .faq-resposta { color: var(--muted); }
+.card-servico .numero, .painel .num, .estrelas { color: var(--dourado-escuro); }
+.faq-pergunta svg { color: var(--verde); }
+.tabela-valores { color: var(--texto); }
+
+/* Bloco dourado em destaque, como o “Por que Sawaru?” do original */
+.citacao-destaque { background: var(--dourado); border-color: var(--dourado); border-top-color: var(--dourado-claro); }
+.citacao-destaque blockquote,
+.citacao-destaque cite { color: #122a04; }
+
+/* Pop-up fixo também segue a paleta */
+.whatsapp-fixo {
+  background: var(--verde-escuro); color: var(--creme);
+  border-color: var(--dourado-claro);
+}
+.whatsapp-fixo small { color: #cfd6c0; }
+.popup-icone { background: var(--dourado-claro); color: var(--verde-escuro); }
+
 /* ---------- Respeito a quem prefere menos movimento ---------- */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

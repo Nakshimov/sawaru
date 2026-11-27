@@ -2,7 +2,7 @@
 
 Refação do site [sawaru.com.br](https://www.sawaru.com.br/) com a estrutura do projeto **Lumina Estética & Bem-estar**, mas com a tonalidade do original da Sawaru: verde-oliva (#1c3c04 / #326c07), creme e dourado suave (#a4994a / #eac461), tipografia Playfair Display + Quicksand/Poppins e um tom de texto mais zen. Foco em SEO e agendamento pelo WhatsApp.
 
-Site estático (HTML + CSS + JS), responsivo, em uma única página.
+Site estático (HTML + CSS + JS), responsivo, em uma única página. A tonalidade geral segue a página inicial original: fundo verde-oliva profundo (#1c3c04), cabeçalho verde (#326c07), textos creme (#eee8d8) e detalhes em dourado (#a4994a / #eac461).
 
 ## Como abrir
 
